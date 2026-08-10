@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Practice – Past Tenses</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="page-header"><h1>English Practice</h1><p>Past Tenses</p></header>
+<section id="menuView" class="card"><div id="menuSections"></div></section>
+
+<section id="quizView" class="card hidden">
+  <div class="quiz-meta">
+    <div><div id="exerciseGroup" class="eyebrow"></div><h2 id="exerciseTitle"></h2></div>
+    <div class="score-box"><div id="progress"></div><div>Score: <span id="liveScore"></span></div></div>
+  </div>
+  <div id="passageBox" class="passage-box hidden"><h3 id="passageTitle"></h3><div id="passageText" class="passage-text"></div></div>
+  <div id="questionText" class="question"></div>
+  <input id="answerInput" class="answer-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type your answer">
+  <div class="actions">
+    <button id="checkBtn" class="button primary">Check</button>
+    <button id="nextBtn" class="button primary hidden">Next →</button>
+    <button id="menuBtn" class="button secondary">Back to menu</button>
+  </div>
+  <div id="feedback" class="feedback"></div>
+  <div id="explanation" class="explanation hidden"></div>
+</section>
+
+<section id="resultView" class="card hidden result">
+  <h2>Completed!</h2><div id="finalScore" class="score-large"></div><div id="finalPercent" class="percent"></div>
+  <div class="actions centered">
+    <button id="restartBtn" class="button primary">Restart</button>
+    <button id="reviewBtn" class="button secondary">Review mistakes</button>
+    <button id="resultMenuBtn" class="button secondary">Back to menu</button>
+  </div>
+</section>
+
+<section id="reviewView" class="card hidden">
+  <h2>Review mistakes</h2><div id="mistakesList"></div>
+  <div class="actions">
+    <button id="reviewRestartBtn" class="button primary">Retry this exercise</button>
+    <button id="reviewMenuBtn" class="button secondary">Back to menu</button>
+  </div>
+</section>
+</main>
+<script src="data/past.js"></script>
+<script src="app.js"></script>
+</body></html>

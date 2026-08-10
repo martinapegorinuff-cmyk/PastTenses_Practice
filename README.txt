@@ -1,0 +1,1 @@
+Extract the ZIP, open the folder and double-click index.html. The program works offline.
